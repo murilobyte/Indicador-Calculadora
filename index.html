@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora — Indicador+</title>
+  <link rel="stylesheet" href="https://use.typekit.net/gku0pni.css" />
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+<body>
+
+  <!-- ===================== SEÇÃO 1 — HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <h1 class="hero__title">
+        <span class="line">Veja quanto sua carteira</span>
+        <span class="line">rende mais com nosso</span>
+        <span class="line">portfólio</span>
+      </h1>
+
+      <p class="hero__desc">
+        Você já conhece o Indicador+. Agora é só colocar números: cada
+        empresa ativa na sua carteira é uma indicação em potencial e uma
+        comissão recorrente para você.
+      </p>
+
+      <a href="#calculadora" class="hero__btn" id="btnCalcular">Calcular</a>
+    </div>
+  </section>
+
+  <!-- ===================== SEÇÃO 2 — CALCULADORA "SUA CARTEIRA" ===================== -->
+  <!-- Componente existente (Calculadora/) integrado inline na página. -->
+  <section class="calc-section" id="calculadora">
+    <div class="calc-wrapper" id="calcWrapper">
+      <div class="calc-stage">
+
+        <!-- Metade esquerda (preta) — título -->
+        <div class="panel-title">
+          <h1>Veja quanto sua carteira rende mais com nosso portfólio</h1>
+        </div>
+
+        <!-- Metade direita (violeta) — formulário -->
+        <div class="panel-input">
+          <h2>Sua carteira</h2>
+          <p class="subtitle">Informe quantos clientes você atende para calcular o potencial</p>
+
+          <div class="input-label">Quantos clientes você atende hoje?</div>
+          <div class="input-wrap">
+            <!-- PLACEHOLDER: ícone de usuário (input da calculadora) — mantido do componente existente -->
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+            </span>
+            <input type="number" id="clientsInput" min="1" max="100000" placeholder="" inputmode="numeric">
+          </div>
+          <p class="input-help">Considere o total de empresas ativas na sua carteira contábil</p>
+
+          <div class="preset-grid">
+            <button class="preset-btn" data-value="50">50</button>
+            <button class="preset-btn" data-value="100">100</button>
+            <button class="preset-btn" data-value="250">250</button>
+            <button class="preset-btn" data-value="500">500</button>
+            <button class="preset-btn" data-value="1000">1000</button>
+            <button class="preset-btn" data-value="2000">2000</button>
+          </div>
+
+          <div class="cta-wrap">
+            <button class="cta-btn" id="calcBtn">Quero conhecer o Indicador+</button>
+          </div>
+        </div>
+
+        <!-- Painel de resultados (revelado após o cálculo) -->
+        <div class="panel-results" id="resultsPanel">
+          <h3 class="results-title">Com o Indicador+ sua <br>comissão aumenta em</h3>
+
+          <div class="results-hero">
+            <div class="label">Seu potencial de comissão anual</div>
+            <div class="value" id="annualValue"><span class="currency-prefix">R$</span>0,00</div>
+          </div>
+
+          <div class="results-row">
+            <div class="stat-card">
+              <div class="label">Média por mês</div>
+              <div class="value" id="monthlyValue"><span class="currency-prefix">R$</span>0,00</div>
+            </div>
+            <div class="stat-card">
+              <div class="label">MRR - Receita Recorrente mensal</div>
+              <div class="value" id="mrrValue"><span class="currency-prefix">R$</span>0,00</div>
+            </div>
+          </div>
+
+          <div class="compare-row">
+            <div class="compare-card gray">
+              <div class="tag">Só certificado</div>
+              <div class="heading">O que você<br>já ganha</div>
+              <div class="big" id="certificateValue"><span class="currency-prefix">R$</span>0,00</div>
+              <div class="sub">Comissão por renovação</div>
+              <div class="foot">Ganho pontual, atrelado ao ciclo de renovação do certifica. Volta a zero quando o cliente renova.</div>
+            </div>
+            <div class="compare-card orange">
+              <div class="tag">Com indicador+</div>
+              <div class="heading">O que você passa<br>a ganhar</div>
+              <div class="big" id="totalValue"><span class="currency-prefix">R$</span>0,00</div>
+              <div class="sub">Recorrente todo mês</div>
+              <div class="foot">Ganho recorrente, somando certificado + ERP, Signer, Registro e muito mais. Cresce a cada nova indicação ativa.</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SEÇÃO 3 — CTA FINAL ===================== -->
+  <section class="cta-final" id="cta-final">
+    <div class="cta-card" id="ctaCard">
+      <h2 class="cta-title">Essa renda já podia estar entrando no seu bolso.</h2>
+
+      <p class="cta-sub">
+        Você indica. A Syngular vende, entrega e dá o suporte. A comissão
+        chega todo mês enquanto o cliente for ativo, e você acompanha cada
+        indicação em tempo real.
+      </p>
+
+      <!-- PLACEHOLDER: ação/link do botão "Quero ativar minha carteira" -->
+      <button class="cta-final__btn" id="btnAtivar" type="button">Quero ativar minha carteira</button>
+    </div>
+  </section>
+
+  <!-- ===================== SEÇÃO 4 — RODAPÉ ===================== -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <!-- Canto superior direito: bloco cadastral -->
+      <!-- PLACEHOLDER: dados cadastrais oficiais —
+           Linha 1: Razão/nome + atividade (ex: "Syngular® - Autoridade Certificadora")
+           Linha 2: CNPJ
+           Linha 3: Endereço (rua, número, complemento, bairro)
+           Linha 4: Cidade/UF - CEP
+           Colar os valores exatos aqui manualmente. -->
+      <div class="footer__legal">
+        <p><strong>Syngular®</strong> - Autoridade Certificadora</p>
+        <p>CNPJ 00.000.000/0000-00</p>
+        <p>Rua ____________, nº __, complemento, bairro</p>
+        <p>Cidade/UF - CEP _____-___</p>
+      </div>
+
+      <!-- Canto inferior esquerdo: logo grande sutil -->
+      <!-- PLACEHOLDER: logo SVG syngular -->
+      <div class="footer__logo" aria-hidden="true">syngular</div>
+
+      <!-- Canto inferior direito: copyright -->
+      <p class="footer__copy">© 2026 Syngular · Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
